@@ -1,0 +1,30 @@
+#include<stdio.h>
+int main(){
+    int units;
+    int bill;
+    printf("-------------------------------------\n");
+    printf("WELCOME TO ELECTRICITY BILL OPERATOR!!!!\n");
+    printf("--------------------------------------\n");
+    printf("please enter your units!!!!: \n");
+    scanf("%d",&units);
+    if(units<=50){
+        bill=units*3;
+        printf("RUPEES %d is your amount!!\n ",bill);
+    }else if(units<=100){
+        units=50*3+(units-50)*4;
+        printf("RUPEES %d is your amount!!\n ",bill);
+        
+    }else if(units<=200){
+        bill=50*3+100*4+(units-100)*5;
+         printf("RUPEES %d is your amount!!\n ",bill);
+    }else{
+        bill=50*3+100*4+200*5+(units-200)*8;
+        printf("RUPEES %d is your amount!!\n ",bill);
+        
+    }
+        
+  
+    
+    
+    return 0;
+}
